@@ -67,13 +67,6 @@ examples/
 presets/     (planned) baked fabric presets
 ```
 
-## Roadmap
-
-1. Texture editor and baker: weave and knit pattern generator, specular tables, noise tiles, lookup tables, presets.
-2. Fabric material on an animated plane, with environment lighting, profiled on device.
-3. Package as a library with a small API, docs and examples.
-4. Cloth simulation with user interaction and cheap self-collision.
-
 ## References
 
 - Yunchen Yu, Bruce Walter, Steve Marschner, Andrea Weidlich. *Realistic Cloth Rendering with a Ray-Wave Hybrid Shading Model.* ACM Transactions on Graphics 44(6), 2025. [doi:10.1145/3763359](https://doi.org/10.1145/3763359)
